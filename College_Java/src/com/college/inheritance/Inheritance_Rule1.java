@@ -1,0 +1,40 @@
+package com.college.inheritance;
+
+
+//-if a class extends to another class it will acquire all the properties and behaviours of the parent class 
+
+
+public class Inheritance_Rule1 {
+
+	public static void main(String[] args) {
+	
+		Child c= new Child();
+		
+		System.out.println(c.a);
+		
+		System.out.println("------------------------------");
+		c.disp();
+
+	}
+
+}
+
+class Parent{
+	
+	int a=10;
+	int b=20;
+	
+	void disp()
+	{
+		System.out.println(a);
+		System.out.println(b);
+		
+	}
+}
+
+
+class Child extends Parent{
+	
+	
+	
+}
